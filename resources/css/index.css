@@ -1,0 +1,69 @@
+#imgpres {
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+    border-radius: 1em;
+    position: relative;
+    margin-top: 50px;
+}
+
+#imgpres::before{
+    position: absolute;
+    content:"Bienvenue au Yard !";
+    width: 50%;
+    z-index: 1;
+    left: 5%;
+    color: #f14406;
+    top: 5%;
+    font-family: 'Milker', sans-serif;
+    font-size: 5em;
+}
+
+/*présentation du blog*/
+#presentation{
+    background-color: #f14406;
+    display: flex;
+    margin-top: 50px;
+    padding: 50px;
+    justify-content: space-around;
+}
+
+#presentation h1{
+    color: #fceed3;
+    font-family: 'Milker', sans-serif;
+}
+
+#presentation p{
+    color: #fceed3;
+    width: 25%;
+    text-align: right;
+    font-size: 1.5em;
+    font-family :Helvetica, sans-serif;
+}
+
+/*les articles*/
+
+.grille{
+    display: grid;
+    grid-template-columns:  repeat(3, 1fr);
+    grid-template-rows: 1fr ;
+    grid-gap: 15px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.grille .grille-style{
+    display: grid;
+    border-radius: 1em ;
+    padding: 25px 50px;
+    background-color: white;
+    box-shadow: 5px 5px #f14406;
+}
+
+.grille a{
+    text-decoration: none;
+    color: black;
+    font-size: larger;
+  
+}

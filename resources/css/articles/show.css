@@ -1,0 +1,188 @@
+.container {
+    width: 900px;
+    margin: 50px auto;
+    background: white;
+    padding: 40px;
+    border: 4px solid #f14406;
+    border-radius: 20px;
+    color: #533012;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    box-shadow: 10px 10px 0 #533012;
+}
+
+.container h1 {
+    font-family: 'Milker', sans-serif;
+    font-size: 3em;
+    text-align: center;
+    color: #f14406;
+    margin-bottom: 30px;
+}
+
+.container h3 {
+    font-family: 'Churchward69', sans-serif;
+    color: #533012;
+    font-size: 1.5em;
+}
+
+.container #entete-article {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.container #enteteD img {
+    width: 350px;
+    height: auto;
+    border: 4px solid #2faf5D;
+    border-radius: 15px;
+    box-shadow: 6px 6px 0 #fceed3;
+}
+
+.container audio {
+    width: 100%;
+    margin: 20px 0;
+    border: 4px solid #f9b92d;
+    border-radius: 50px;
+    background: #fceed3;
+}
+
+.container #resume {
+    margin: 30px 0;
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
+.container ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.container ul li {
+    padding: 10px 25px;
+    border: 3px solid #533012;
+    border-radius: 50px;
+    background: white;
+    font-weight: bold;
+}
+
+.container button {
+    padding: 12px 24px;
+    border: 3px solid #533012;
+    border-radius: 10px;
+    background: white;
+    font-family: 'Churchward69', sans-serif;
+    cursor: pointer;
+    font-size: 1em;
+    margin-right: 0;
+    transition: 0.2s;
+}
+
+.container a {
+    color: #f14406;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container > div:last-child {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.container > div:last-child a {
+    background: #533012;
+    color: #fceed3;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-family: 'Churchward69', sans-serif;
+}
+
+.top-actions {
+    width: 900px;
+    margin: 40px auto 20px auto;
+    text-align: right;
+}
+
+.btn-modif {
+    display: inline-block;
+    background-color: #2faf5D;
+    color: #fceed3;
+    font-family: 'Churchward69', sans-serif;
+    padding: 10px 20px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 1.1em;
+    border: 3px solid #2faf5D;
+    box-shadow: 4px 4px 0 #f14406;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-modif:hover {
+    background-color: #1f8e46;
+    color: #533012;
+    box-shadow: 6px 6px 0 #f14406;
+    transform: translate(-2px, -2px);
+}
+
+.like-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.like-container form {
+    margin: 0;
+}
+
+.btn-like:hover {
+    background-color: #27c12a;
+    box-shadow: 4px 4px 0 #533012;
+    transform: translate(-2px, -2px);
+}
+
+.btn-dislike:hover {
+    background-color: #ff0c0c;
+    box-shadow: 4px 4px 0 #533012;
+    transform: translate(-2px, -2px);
+}
+
+.container textarea {
+    width: 100%;
+    display: block;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 2px solid #533012;
+    border-radius: 10px;
+    background-color: #fafafa;
+    font-family: inherit;
+    font-size: 1rem;
+    min-height: 100px;
+    resize: vertical;
+}
+
+.container textarea:focus {
+    background-color: #fff;
+    border-color: #f14406;
+    outline: none;
+}
+
+.container textarea + button,
+.container form:not(.like-container form) button[type="submit"] {
+    background-color: #2faf5D;
+    color: #fceed3;
+    margin-top: 5px;
+}
+
+.container textarea + button:hover,
+.container form:not(.like-container form) button[type="submit"]:hover {
+    background-color: #1f8e46;
+    color: white;
+    box-shadow: 4px 4px 0 #533012;
+    transform: translate(-2px, -2px);
+}

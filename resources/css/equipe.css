@@ -1,0 +1,49 @@
+.contact-container {
+    max-width: 1300px;
+    margin: 3vh auto;
+}
+
+.grid-equipe {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap: 5vw;
+    padding: 5vh;
+    width: fit-content;
+    margin: 0 auto;
+    background-color: whitesmoke;
+    border-radius: 1em;
+    box-shadow: #333333 2px 2px 2px;
+    font-family: Arial, Helvetica, sans-serif;
+    align-items: center;
+}
+
+.membre {
+    text-align: center;
+}
+
+.membre img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: contain;
+    background-color: #f14406;
+}
+
+iframe {
+    margin : 0 auto 2vh auto;
+}
+
+h1, h2 {
+    text-align: center;
+    font-family: 'Milker', sans-serif;
+    color: #f14406;
+}
+
+li {
+    list-style-type: none;
+}
+
+p {
+    font-weight: 600;
+}

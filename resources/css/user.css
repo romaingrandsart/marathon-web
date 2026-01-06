@@ -1,0 +1,193 @@
+.container > h1 {
+    color: #f14406;
+    font-family: 'Milker', sans-serif;
+    text-align: center;
+    padding: 30px 0;
+    margin-bottom: 30px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 1em;
+    box-shadow: 5px 5px #f14406;
+    margin-bottom: 50px;
+}
+
+.profile-avatar {
+    flex-shrink: 0;
+}
+
+.profile-avatar img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #f14406;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-stats {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.profile-stats p {
+    font-size: 1.1em;
+    color: #333;
+    font-weight: 500;
+    margin: 0;
+}
+
+.profile-stats strong {
+    color: #f14406;
+    font-size: 1.3em;
+}
+
+/* Boutons de suivi */
+.profile-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.profile-actions form {
+    margin: 0;
+}
+
+.profile-actions button {
+    padding: 12px 25px;
+    background-color: #2faf5d;
+    color: white;
+    border: none;
+    border-radius: 0.5em;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px rgba(241, 68, 6, 0.3);
+}
+
+.profile-actions button:hover {
+    background-color: #177b3b;
+    transform: translateY(-2px);
+}
+
+.profile-actions button:active {
+    transform: translateY(0);
+}
+
+/* Séparateurs */
+.container > hr {
+    border: none;
+    border-top: 2px solid #f14406;
+    margin: 50px 0;
+}
+
+/* Titres de sections */
+.container > h2 {
+    color: #f14406;
+    font-family: 'Milker', sans-serif;
+    font-size: 2em;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #f14406;
+}
+
+/* Section articles publiés */
+.articles-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+/* Section articles aimés */
+.liked-articles {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.liked-article {
+    background-color: white;
+    padding: 25px;
+    border-radius: 1em;
+    box-shadow: 5px 5px #f14406;
+    transition: all 0.3s ease;
+}
+
+.liked-article:hover {
+    box-shadow: 0 4px 8px #2faf5d;
+    transform: translateY(-3px);
+}
+
+.liked-article h3 {
+    color: #f14406;
+    font-family: 'Milker', sans-serif;
+    margin: 0 0 10px 0;
+}
+
+.liked-article p {
+    color: #666;
+    margin: 0 0 10px 0;
+    line-height: 1.6;
+}
+
+.liked-article small {
+    color: #999;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Section rythmes préférés */
+.preferred-rhythms {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.rhythm-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 1em;
+    box-shadow: 5px 5px #f14406;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.rhythm-item:hover {
+    box-shadow: 0 4px 8px #2faf5d;
+    transform: translateY(-3px);
+}
+
+.rhythm-item p {
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    margin: 0;
+    font-size: 1.1em;
+}
+
+.rhythm-count {
+    color: #f14406;
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+.container > p {
+    text-align: center;
+    color: #f14406;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.1em;
+    padding: 30px;
+}

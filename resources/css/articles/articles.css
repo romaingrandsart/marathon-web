@@ -1,0 +1,215 @@
+h1{
+    color: #f14406;
+    font-family: 'Milker', sans-serif;
+    text-align: center;
+    position: relative;
+}
+
+.grille{
+    display: grid;
+    grid-template-columns:  repeat(3, 1fr);
+    grid-template-rows: 1fr ;
+    grid-gap: 15px;
+    margin-top: 50px;
+    margin-bottom: 250px;
+}
+
+.grille .grille-style{
+    border-radius: 1em ;
+    padding: 25px 50px;
+    background-color: white;
+    box-shadow: 5px 5px #f14406;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.grille a {
+    text-decoration: none;
+    color: black;
+    font-size: larger;
+
+}
+
+.grille-style img{
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 1em;
+    flex-shrink: 0;
+}
+
+.grille-style h2{
+    color: #f14406;
+    font-family: 'Milker', sans-serif;
+    margin: 10px 0 5px 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.grille-style p{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.grille-style:hover{
+    box-shadow: 0 4px 8px #2faf5d ;
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+
+
+/*bouton création article*/
+
+.button {
+    text-decoration: none;
+    color: #fceed3;
+    background-color: #f14406;
+    border-radius: 0.5em;
+    padding: 5px 15px;
+    position: absolute;
+    top : 80px;
+    right: 15px;
+}
+
+
+#filtre {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 20px;
+
+    /* Style "Boîte" */
+    background-color: white;
+    padding: 25px;
+    margin: 40px auto;
+    max-width: 900px;
+    border: 3px solid #f14406;
+    border-radius: 1em;
+    box-shadow: 8px 8px 0 #533012;
+}
+
+#filtre div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 200px;
+}
+
+#filtre label {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: bold;
+    color: #533012;
+    margin-bottom: 8px;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+#filtre input[type="text"],
+#filtre select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #533012;
+    border-radius: 0.5em;
+    background-color: #fceed3;
+    font-size: 1em;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.2s;
+}
+
+#filtre input:focus,
+#filtre select:focus {
+    background-color: white;
+    border-color: #f14406;
+    box-shadow: 0 0 0 3px rgba(241, 68, 6, 0.2);
+}
+
+#filtre button {
+    background-color: #2faf5D;
+    color: #fceed3;
+    font-family: 'Milker', sans-serif;
+    font-size: 1.2em;
+    padding: 10px 30px;
+    border: 2px solid #533012;
+    border-radius: 0.5em;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 #533012;
+    transition: all 0.2s;
+    height: 46px;
+    margin-bottom: 2px;
+}
+
+#filtre button:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 #533012;
+    background-color: #1f8e46;
+}
+
+#filtre a {
+    color: #533012;
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: 0.9em;
+    padding-bottom: 15px;
+    transition: color 0.3s;
+}
+
+#filtre a:hover {
+    color: #f14406;
+}
+
+
+/*un article*/
+
+#entete-article {
+    display: flex;
+    justify-content: space-between;
+}
+
+#enteteG{
+    display: flex;
+    flex-direction: column;
+    flex-basis: 50%;
+}
+
+#enteteG h3{
+    color: #f14406;
+    font-family: 'Milker', sans-serif;
+}
+
+#enteteG a {
+    text-decoration: none;
+    color: black;
+}
+
+#enteteD img{
+    width: 100%;
+    object-fit: cover;
+}
+
+
+
+#resume{
+    background-color: #f14406;
+    border-radius: 1em;
+    padding: 40px 0;
+}
+
+
+
+#resume p{
+    color: #fceed3;
+    font-family :Arial, Helvetica, sans-serif;
+}

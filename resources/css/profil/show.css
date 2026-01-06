@@ -1,0 +1,141 @@
+main {
+    width: 900px;
+    margin: 50px auto;
+    background: white;
+    padding: 40px;
+    border: 4px solid #f14406;
+    border-radius: 20px;
+    color: #533012;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    box-shadow: 10px 10px 0 #533012;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: 'Milker', sans-serif;
+    font-size: 3em;
+    text-align: center;
+    color: #f14406;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-family: 'Churchward69', sans-serif;
+    color: #533012;
+    font-size: 2em;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-family: 'Churchward69', sans-serif;
+    color: #2faf5D;
+    font-size: 1.5em;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+hr {
+    border: 0;
+    height: 3px;
+    background: #533012;
+    margin: 30px 0;
+    opacity: 0.2;
+}
+
+p {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin: 15px 0;
+}
+
+a {
+    color: #f14406;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: #2faf5D;
+}
+
+h2 + p + img + p a,
+h2 + p + p a {
+    display: inline-block;
+    background-color: #2faf5D;
+    color: #fceed3;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 2px solid #2faf5D;
+    margin-top: 10px;
+    box-shadow: 4px 4px 0 #f14406;
+}
+
+h2 + p + img + p a:hover,
+h2 + p + p a:hover {
+    background-color: #1f8e46;
+    color: white;
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 #533012;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+}
+
+li {
+    background: #fafafa;
+    border: 2px solid #ddd;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+li:hover {
+    border-color: #f14406;
+    background-color: #fceed3;
+}
+
+li a {
+    background: #533012;
+    color: #fceed3;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-family: 'Churchward69', sans-serif;
+}
+
+li a:hover {
+    background: #f14406;
+    color: white;
+}
+
+div > h3 + div {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+div > h3 + div > div {
+    background: #e8f5e9;
+    border: 2px dashed #2faf5D;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}

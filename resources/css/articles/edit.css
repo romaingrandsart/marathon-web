@@ -1,0 +1,129 @@
+.titre-page {
+    color: #f14406;
+    font-family: 'Milker', sans-serif;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.erreurs {
+    background-color: #fce2e0;
+    border: 2px solid #f14406;
+    border-radius: 1em;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.erreurs-liste {
+    list-style: disc;
+    padding-left: 20px;
+    color: #533012;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FORMULAIRE ARTICLE */
+.form-article {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto 100px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 1em;
+    box-shadow: 5px 5px #f14406;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-label {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: bold;
+    color: #533012;
+    margin-bottom: 8px;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+.form-input,
+.form-textarea,
+.form-select,
+.form-file {
+    padding: 12px;
+    border: 2px solid #533012;
+    border-radius: 0.5em;
+    font-size: 1em;
+    outline: none;
+    box-sizing: border-box;
+    background-color: #fceed3;
+    transition: all 0.2s;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus,
+.form-file:focus {
+    background-color: white;
+    border-color: #f14406;
+    box-shadow: 0 0 0 3px rgba(241, 68, 6, 0.2);
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-image-preview {
+    margin-bottom: 10px;
+}
+
+.image-actuelle {
+    width: 100%;
+    max-height: 150px;
+    object-fit: cover;
+    border-radius: 1em;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+}
+
+.form-checkbox {
+    margin-right: 10px;
+}
+
+.btn-submit,
+.btn-annuler {
+    text-decoration: none;
+    color: #fceed3;
+    background-color: #f14406;
+    border-radius: 0.5em;
+    padding: 10px 25px;
+    font-family: 'Milker', sans-serif;
+    font-size: 1.1em;
+    border: 2px solid #533012;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 #533012;
+    transition: all 0.2s;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.btn-submit:hover,
+.btn-annuler:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 #533012;
+    background-color: #1f8e46;
+}
+
+.btn-annuler {
+    background-color: #533012;
+    margin-left: 15px;
+}
+
+.btn-annuler:hover {
+    background-color: #f14406;
+}

@@ -1,0 +1,158 @@
+.create {
+    max-width: 800px;
+    margin: 60px auto;
+    color: #333;
+    width: 90%;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.create h1 {
+    font-family: 'Milker', sans-serif;
+    color: #f14406;
+    padding-bottom: 30px;
+    text-align: center;
+    font-size: 2.5em;
+}
+
+.create form {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.create label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #1a1a1a;
+    font-size: 0.95em;
+}
+
+.create input[type="text"],
+.create textarea,
+.create select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: all 0.2s ease-in-out;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.create input[type="text"]:focus,
+.create textarea:focus,
+.create select:focus {
+    background-color: white;
+    border-color: #f14406;
+    box-shadow: 0 0 0 3px rgba(241, 68, 6, 0.1);
+}
+
+.create .file-upload,
+.create div[style*="border: 1px solid #ccc"] {
+    border: 2px dashed #ddd !important;
+    background-color: #fafafa;
+    text-align: center;
+    padding: 30px !important;
+    border-radius: 8px;
+    transition: border-color 0.3s;
+}
+
+.create .file-upload:hover,
+.create div[style*="border: 1px solid #ccc"]:hover {
+    border-color: #f14406 !important;
+    background-color: #fff5eb;
+}
+
+.create input[type="file"] {
+    font-size: 0.9em;
+}
+
+.create div:has(input[type="checkbox"]) {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    background-color: #fceed3;
+    border-radius: 8px;
+    border-left: 4px solid #f14406;
+}
+
+.create label:has(input[type="checkbox"]) {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 0;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #f14406;
+}
+
+.create input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #f14406;
+}
+
+.create div > p {
+    color: #e02e2e;
+    font-size: 0.85em;
+    margin-top: 6px;
+    font-weight: 500;
+}
+
+.create p {
+    margin: 0;
+    color: #666;
+    font-size: 0.9em;
+}
+
+.create form > div:last-child {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.create button[type="submit"] {
+    background-color: #2faf5D;
+    color: white;
+    font-family: 'Helvetica Neue', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.1s ease, background-color 0.2s;
+    box-shadow: 0 4px 6px rgba(241, 68, 6, 0.3);
+}
+
+.create button[type="submit"]:hover {
+    background-color: #1f8e46;
+    transform: translateY(-1px);
+}
+
+.create button[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+.create a {
+    color: #888;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.create a:hover {
+    color: #333;
+    text-decoration: underline;
+}

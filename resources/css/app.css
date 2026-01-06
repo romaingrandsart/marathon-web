@@ -1,0 +1,135 @@
+@font-face {
+    font-family: 'Milker';
+    src: url('/resources/fonts/milker/milker.regular.otf') format('opentype');
+    font-style: normal;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+body {
+    background-color: #fceed3;
+}
+
+nav {
+    font-family: 'Milker', sans-serif;
+    padding: 10px;
+}
+
+.grille {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    align-content: center;
+    background-color: white;
+}
+
+.navigation h3 {
+    color: #f14406;
+    display: flex;
+    padding-left: 10px;
+    align-items: center;
+}
+
+.navigation a:hover {
+    color: #2faf5d;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #f14406;
+    display: flex;
+    align-items: center;
+}
+
+#navG {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+#navG a {
+    padding-left: 10px;
+}
+
+#navD {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+#navD a {
+    padding-right: 10px;
+}
+
+.navigation a img {
+    height: 35px;
+    width: auto;
+    display: block;
+    margin: 0 auto;
+    vertical-align: middle;
+}
+
+.navigation > a {
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    padding-bottom: 10px;
+}
+
+footer h3,
+footer h2 {
+    color: #f14406;
+    font-family: 'Milker', sans-serif;
+    display: flex;
+    align-items: center;
+}
+
+footer a {
+    text-align: right;
+    font-family: Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-logo {
+    height: 40px;
+    width: auto;
+}
+
+
+.app-info {
+    font-weight: bold;
+    font-size: 1.5em;
+    color: #333;
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    box-shadow: #333333 2px 2px 2px;
+}
